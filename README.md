@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF3CAC&center=true&vCenter=true&width=640&lines=C%2B%2B+Developer;Reverse+Engineer;Binary+Analyst;Game+Internals+Explorer" alt="C++ Developer / Reverse Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF3CAC&center=true&vCenter=true&width=640&lines=C%2B%2B+Developer;Reverse+Engineer;Binary+Analyst;Game+Internals+Explorer" alt="JSD" />
 </p>
 
 ```text
